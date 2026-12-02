@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=pearl-preview-7">
+  <link rel="stylesheet" href="css/style.css?v=creative-20261202">
 </head>
 <body>
   <!-- Header -->
@@ -57,10 +57,19 @@
   <!-- Main Content -->
   <main class="site-content">
     <div class="work-intro"><p>Applied AI · Python &amp; Rust backends · Music technology</p><p class="availability">Lima, Peru · Remote across US &amp; European time zones · Open to sponsored relocation</p><div class="project-links"><a class="project-link" href="contact.html">Discuss a role</a><a class="project-link" href="https://github.com/manuelalvarezml" target="_blank" rel="noopener">GitHub</a></div></div>
-    <section class="project-grid" aria-label="Selected work">
+    <nav class="work-sections-nav" aria-label="Project sections">
+      <a href="#engineering">Engineering &amp; Research</a>
+      <a href="#creative">Creative Projects</a>
+    </nav>
+    <section class="work-section" id="engineering" aria-labelledby="engineering-title">
+      <header class="work-section-header">
+        <h2 id="engineering-title">Engineering &amp; Research</h2>
+        <p>Applied AI, products, and experiments in machine learning and sensing.</p>
+      </header>
+      <div class="project-grid">
 
 
-      <a href="project-preauth.html" class="project-card"><div class="project-image"><img src="media/projects/current/preauth.svg" alt="" loading="lazy" width="960" height="750"></div><div class="project-info"><p class="project-status">Production · AI Engineer</p><h2 class="project-title">Preauth / Victoria</h2><p class="project-description">Production voice/text agents, AWS reporting and evidence-grounded LLM evaluation.</p></div></a>
+      <a href="project-preauth.html" class="project-card"><div class="project-image"><img src="media/projects/current/preauth.svg" alt="" loading="lazy" width="960" height="750"></div><div class="project-info"><p class="project-status">Production · AI Engineer</p><h3 class="project-title">Preauth / Victoria</h3><p class="project-description">Production voice/text agents, AWS reporting and evidence-grounded LLM evaluation.</p></div></a>
 
       <a href="project-promptlist.html" class="project-card">
         <div class="project-image">
@@ -80,10 +89,10 @@
             <path d="M576 237v16l12-8z" fill="#23392f"/>
           </svg>
         </div>
-        <div class="project-info"><p class="project-status">Deployed · Invite-only beta</p><h2 class="project-title">Promptlist</h2><p class="project-description">Conversational Spotify playlists from your own library. Built in Rust with durable AWS jobs and private account storage.</p></div>
+        <div class="project-info"><p class="project-status">Deployed · Invite-only beta</p><h3 class="project-title">Promptlist</h3><p class="project-description">Conversational Spotify playlists from your own library. Built in Rust with durable AWS jobs and private account storage.</p></div>
       </a>
 
-      <a href="project-resonant.html" class="project-card"><div class="project-image"><img src="media/projects/current/resonant.svg" alt="" loading="lazy" width="960" height="750"></div><div class="project-info"><p class="project-status">Deployed · Private trial</p><h2 class="project-title">Resonant</h2><p class="project-description">Natural-language music discovery, explainable playlists and private progressive DJ mixes.</p></div></a>
+      <a href="project-resonant.html" class="project-card"><div class="project-image"><img src="media/projects/current/resonant.svg" alt="" loading="lazy" width="960" height="750"></div><div class="project-info"><p class="project-status">Deployed · Private trial</p><h3 class="project-title">Resonant</h3><p class="project-description">Natural-language music discovery, explainable playlists and private progressive DJ mixes.</p></div></a>
       <!-- Project 1: Infinite Music AI -->
       <a href="project-infinite-music.html" class="project-card">
         <div class="project-image has-overlay">
@@ -92,13 +101,13 @@
           </video>
         </div>
         <div class="project-info">
-          <h2 class="project-title">Infinite Music AI</h2>
+          <h3 class="project-title">Infinite Music AI</h3>
           <p class="project-description">MusicGen fine-tuning, audio-text data pipelines and a demo opened to 100+ users</p>
         </div>
       </a>
 
 
-      <a href="project-nash-life-manager.html" class="project-card"><div class="project-image"><img src="media/projects/current/nash-life-manager.svg" alt="" loading="lazy" width="960" height="750"></div><div class="project-info"><p class="project-status">Active development · Local prototype</p><h2 class="project-title">Nash Life Manager</h2><p class="project-description">Voice-first agents, persistent memory and scheduling with explicit approval.</p></div></a>
+      <a href="project-nash-life-manager.html" class="project-card"><div class="project-image"><img src="media/projects/current/nash-life-manager.svg" alt="" loading="lazy" width="960" height="750"></div><div class="project-info"><p class="project-status">Active development · Local prototype</p><h3 class="project-title">Nash Life Manager</h3><p class="project-description">Voice-first agents, persistent memory and scheduling with explicit approval.</p></div></a>
       <!-- Project 2: MindTech -->
       <a href="project-mindtech.html" class="project-card">
         <div class="project-image">
@@ -107,7 +116,7 @@
           </video>
         </div>
         <div class="project-info">
-          <h2 class="project-title">MindTech</h2>
+          <h3 class="project-title">MindTech</h3>
           <p class="project-description">Diffusion models for audio synthesis using spectrogram representations</p>
         </div>
       </a>
@@ -120,7 +129,7 @@
           </video>
         </div>
         <div class="project-info">
-          <h2 class="project-title">MIT CBMM</h2>
+          <h3 class="project-title">MIT CBMM</h3>
           <p class="project-description">Computational models of visual perception and scene classification</p>
         </div>
       </a>
@@ -133,8 +142,8 @@
           </video>
         </div>
         <div class="project-info">
-          <h2 class="project-title">Multispectral Imaging</h2>
-          <p class="project-description">Custom imaging system for fruit maturity classification using ML</p>
+          <h3 class="project-title">Multispectral Imaging</h3>
+          <p class="project-description">Undergraduate thesis: a custom imaging system for fruit maturity classification using ML.</p>
         </div>
       </a>
 
@@ -146,11 +155,38 @@
           </video>
         </div>
         <div class="project-info">
-          <h2 class="project-title">Remote Sensing</h2>
+          <h3 class="project-title">Remote Sensing</h3>
           <p class="project-description">Satellite image processing to quantify deforestation in the Peruvian Amazon</p>
         </div>
       </a>
 
+      </div>
+    </section>
+
+    <section class="work-section" id="creative" aria-labelledby="creative-title">
+      <header class="work-section-header">
+        <h2 id="creative-title">Creative Projects</h2>
+        <p>Music, live performance, and spaces for art and technology.</p>
+      </header>
+      <div class="project-grid">
+        <a href="project-laboratorio.html" class="project-card">
+          <div class="project-image project-image-laboratorio">
+            <img src="media/projects/creative/laboratorio.png" alt="" width="1100" height="808" loading="lazy">
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Laboratorio</h3>
+            <p class="project-description">A platform for sonic, visual, and digital experimentation, bringing art and technology into shared spaces.</p>
+          </div>
+        </a>
+        <a href="project-latam-3000.html" class="project-card">
+          <div class="project-image">
+            <img src="media/projects/creative/latam-3000.jpg" alt="Latam 3000 performing a DJ set" width="1920" height="1280" loading="lazy">
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Latam 3000</h3>
+            <p class="project-description">Latin American rhythms, deconstructed club, and electronic experimentation through production, DJ sets, and live performance.</p>
+          </div>
+        </a>
       <!-- Project 6: Nash Equilibrium -->
       <a href="project-nash.html" class="project-card">
         <div class="project-image">
@@ -159,11 +195,27 @@
           </video>
         </div>
         <div class="project-info">
-          <h2 class="project-title">Nash Equilibrium</h2>
+          <h3 class="project-title">Nash Equilibrium</h3>
           <p class="project-description">Experimental electronic music exploring structure, rhythm, and transformation</p>
         </div>
       </a>
 
+      </div>
+    </section>
+
+    <section class="live-feature" aria-labelledby="live-feature-title">
+      <header class="work-section-header">
+        <p class="section-eyebrow">Live at Laboratorio</p>
+        <h2 id="live-feature-title">Latam 3000 at UTEC</h2>
+        <p>Latin American rhythms, ambient textures, and futuristic club sounds. Recorded in Barranco, Lima, on June 26, 2026.</p>
+      </header>
+      <div class="video-embed">
+          <iframe src="https://www.youtube-nocookie.com/embed/6btvyoi57aQ" title="Latam 3000 — Live Set at Laboratorio [02.utec], June 26, 2026" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      <div class="project-links">
+        <a href="project-laboratorio.html" class="project-link">Explore Laboratorio</a>
+        <a href="https://www.youtube.com/watch?v=6btvyoi57aQ" target="_blank" rel="noopener noreferrer" class="project-link">Watch on YouTube</a>
+      </div>
     </section>
   </main>
 
